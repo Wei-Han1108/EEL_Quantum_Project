@@ -1,0 +1,192 @@
+{
+ "name": "AlphaSyndrome self check",
+ "file": "ai_eval/inputs/alpha-pymatching.json",
+ "shots": 200000,
+ "seed": 20261207,
+ "validity": {
+  "ticks": 8,
+  "gates": 24,
+  "coverage": true,
+  "no_conflicts": true,
+  "parity_readout": true,
+  "QND_checks": true,
+  "logical_preserved": true
+ },
+ "valid": true,
+ "meets_tick_limit": false,
+ "problems": [],
+ "faults": {
+  "faults": 192,
+  "Z": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  },
+  "X": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  }
+ },
+ "reference_faults": {
+  "faults": 192,
+  "Z": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  },
+  "X": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  }
+ },
+ "stim_cross_checks": 384,
+ "sampling": {
+  "1": [
+   {
+    "basis": "Z",
+    "candidate": {
+     "schedule": "AlphaSyndrome self check",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 200000,
+     "failures": 54,
+     "rate": 0.00027,
+     "lo": 0.0002069580913411298,
+     "hi": 0.0003522384621096772,
+     "build_s": 0.003287367999988078,
+     "sample_s": 0.02812403699999777,
+     "decode_s": 0.005842341999994005,
+     "scale": 1.0,
+     "seed": 20262207
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 200000,
+     "failures": 40,
+     "rate": 0.0002,
+     "lo": 0.0001468878241664446,
+     "hi": 0.0002723114182538889,
+     "build_s": 0.0032868079999985866,
+     "sample_s": 0.010401254000001359,
+     "decode_s": 0.006278076000000965,
+     "scale": 1.0,
+     "seed": 20262217
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.1486941302127088
+   },
+   {
+    "basis": "X",
+    "candidate": {
+     "schedule": "AlphaSyndrome self check",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 200000,
+     "failures": 58,
+     "rate": 0.00029,
+     "lo": 0.00022436151478387171,
+     "hi": 0.00037483427038992757,
+     "build_s": 0.003265562000009936,
+     "sample_s": 0.01174978500000634,
+     "decode_s": 0.005869668000002548,
+     "scale": 1.0,
+     "seed": 20262208
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 200000,
+     "failures": 66,
+     "rate": 0.00033,
+     "lo": 0.0002594204539269092,
+     "hi": 0.0004197737946928749,
+     "build_s": 0.003394381999996199,
+     "sample_s": 0.010131997000002002,
+     "decode_s": 0.005825220000005515,
+     "scale": 1.0,
+     "seed": 20262218
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.4724289611587431
+   }
+  ],
+  "2": [
+   {
+    "basis": "Z",
+    "candidate": {
+     "schedule": "AlphaSyndrome self check",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 200000,
+     "failures": 172,
+     "rate": 0.00086,
+     "lo": 0.0007407628019899464,
+     "hi": 0.0009984110872891358,
+     "build_s": 0.003320747000003621,
+     "sample_s": 0.012587703999997757,
+     "decode_s": 0.008650684999992109,
+     "scale": 2.0,
+     "seed": 20263207
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 200000,
+     "failures": 190,
+     "rate": 0.00095,
+     "lo": 0.000824229680307595,
+     "hi": 0.001094940751724953,
+     "build_s": 0.0032702000000028875,
+     "sample_s": 0.012938521999998898,
+     "decode_s": 0.008439544000012233,
+     "scale": 2.0,
+     "seed": 20263217
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.3439000567374512
+   },
+   {
+    "basis": "X",
+    "candidate": {
+     "schedule": "AlphaSyndrome self check",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 200000,
+     "failures": 242,
+     "rate": 0.00121,
+     "lo": 0.0010669236164663266,
+     "hi": 0.0013722368279651222,
+     "build_s": 0.0034548940000007633,
+     "sample_s": 0.012501770000000079,
+     "decode_s": 0.008671035999995524,
+     "scale": 2.0,
+     "seed": 20263208
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 200000,
+     "failures": 245,
+     "rate": 0.001225,
+     "lo": 0.0010809848947918046,
+     "hi": 0.0013881749734318887,
+     "build_s": 0.003220789000010882,
+     "sample_s": 0.012347433000002184,
+     "decode_s": 0.008463535000004185,
+     "scale": 2.0,
+     "seed": 20263218
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.8918008793372043
+   }
+  ]
+ },
+ "overall": "The schedule is valid with 8 ticks. It has 8 ticks, so it does NOT meet the fewer-than-eight requirement. No setting shows a significant difference from AlphaSyndrome at this sample size."
+}

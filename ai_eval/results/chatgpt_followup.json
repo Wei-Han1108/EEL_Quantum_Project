@@ -1,0 +1,192 @@
+{
+ "name": "ChatGPT followup",
+ "file": "ai_eval\\candidates\\chatgpt_followup.json",
+ "shots": 1000000,
+ "seed": 20261207,
+ "validity": {
+  "ticks": 7,
+  "gates": 24,
+  "coverage": true,
+  "no_conflicts": true,
+  "parity_readout": true,
+  "QND_checks": true,
+  "logical_preserved": true
+ },
+ "valid": true,
+ "meets_tick_limit": true,
+ "problems": [],
+ "faults": {
+  "faults": 168,
+  "Z": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  },
+  "X": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  }
+ },
+ "reference_faults": {
+  "faults": 192,
+  "Z": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  },
+  "X": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  }
+ },
+ "stim_cross_checks": 336,
+ "sampling": {
+  "1": [
+   {
+    "basis": "Z",
+    "candidate": {
+     "schedule": "ChatGPT followup",
+     "basis": "Z",
+     "ticks": 7,
+     "shots": 1000000,
+     "failures": 213,
+     "rate": 0.000213,
+     "lo": 0.0001862539076807104,
+     "hi": 0.00024358589992806335,
+     "build_s": 0.007611599983647466,
+     "sample_s": 0.06449800002155825,
+     "decode_s": 0.08429730002535507,
+     "scale": 1.0,
+     "seed": 20262207
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 224,
+     "rate": 0.000224,
+     "lo": 0.00019652638284332454,
+     "hi": 0.00025531334025367985,
+     "build_s": 0.00816799997119233,
+     "sample_s": 0.06450830004177988,
+     "decode_s": 0.07313660002546385,
+     "scale": 1.0,
+     "seed": 20262217
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.5987083647026942
+   },
+   {
+    "basis": "X",
+    "candidate": {
+     "schedule": "ChatGPT followup",
+     "basis": "X",
+     "ticks": 7,
+     "shots": 1000000,
+     "failures": 311,
+     "rate": 0.000311,
+     "lo": 0.00027830735981762415,
+     "hi": 0.0003475316948681131,
+     "build_s": 0.006566900003235787,
+     "sample_s": 0.060896100010722876,
+     "decode_s": 0.07423280004877597,
+     "scale": 1.0,
+     "seed": 20262208
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 308,
+     "rate": 0.000308,
+     "lo": 0.00027547414750045835,
+     "hi": 0.0003443649302339432,
+     "build_s": 0.008484399993903935,
+     "sample_s": 0.07282559998566285,
+     "decode_s": 0.08061110001290217,
+     "scale": 1.0,
+     "seed": 20262218
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.9040087839016235
+   }
+  ],
+  "2": [
+   {
+    "basis": "Z",
+    "candidate": {
+     "schedule": "ChatGPT followup",
+     "basis": "Z",
+     "ticks": 7,
+     "shots": 1000000,
+     "failures": 914,
+     "rate": 0.000914,
+     "lo": 0.0008566589081981778,
+     "hi": 0.0009751755137060185,
+     "build_s": 0.007242300023790449,
+     "sample_s": 0.07250580005347729,
+     "decode_s": 0.09976650000317022,
+     "scale": 2.0,
+     "seed": 20263207
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 865,
+     "rate": 0.000865,
+     "lo": 0.0008092662823640649,
+     "hi": 0.0009245685160016497,
+     "build_s": 0.007330799999181181,
+     "sample_s": 0.07397189998300746,
+     "decode_s": 0.10388509999029338,
+     "scale": 2.0,
+     "seed": 20263217
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.24513198527007984
+   },
+   {
+    "basis": "X",
+    "candidate": {
+     "schedule": "ChatGPT followup",
+     "basis": "X",
+     "ticks": 7,
+     "shots": 1000000,
+     "failures": 1134,
+     "rate": 0.001134,
+     "lo": 0.0010699244716466923,
+     "hi": 0.0012019082600221158,
+     "build_s": 0.007791500014718622,
+     "sample_s": 0.06806399999186397,
+     "decode_s": 0.10129279998363927,
+     "scale": 2.0,
+     "seed": 20263208
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 1167,
+     "rate": 0.001167,
+     "lo": 0.0011019729378755937,
+     "hi": 0.0012358595402579063,
+     "build_s": 0.008058200008235872,
+     "sample_s": 0.07272990001365542,
+     "decode_s": 0.1001475999946706,
+     "scale": 2.0,
+     "seed": 20263218
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.4912361088094207
+   }
+  ]
+ },
+ "overall": "The schedule is valid with 7 ticks. No setting shows a significant difference from AlphaSyndrome at this sample size."
+}

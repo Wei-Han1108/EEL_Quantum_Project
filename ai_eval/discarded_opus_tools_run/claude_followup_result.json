@@ -1,0 +1,192 @@
+{
+ "name": "Claude followup",
+ "file": "ai_eval/candidates/claude_followup.json",
+ "shots": 1000000,
+ "seed": 20261207,
+ "validity": {
+  "ticks": 4,
+  "gates": 24,
+  "coverage": true,
+  "no_conflicts": true,
+  "parity_readout": true,
+  "QND_checks": true,
+  "logical_preserved": true
+ },
+ "valid": true,
+ "meets_tick_limit": true,
+ "problems": [],
+ "faults": {
+  "faults": 96,
+  "Z": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  },
+  "X": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  }
+ },
+ "reference_faults": {
+  "faults": 192,
+  "Z": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  },
+  "X": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  }
+ },
+ "stim_cross_checks": 192,
+ "sampling": {
+  "1": [
+   {
+    "basis": "Z",
+    "candidate": {
+     "schedule": "Claude followup",
+     "basis": "Z",
+     "ticks": 4,
+     "shots": 1000000,
+     "failures": 238,
+     "rate": 0.000238,
+     "lo": 0.0002096257199898341,
+     "hi": 0.0002702138955467365,
+     "build_s": 0.0028174719999967124,
+     "sample_s": 0.08728421799999353,
+     "decode_s": 0.03235423900000001,
+     "scale": 1.0,
+     "seed": 20262207
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 238,
+     "rate": 0.000238,
+     "lo": 0.0002096257199898341,
+     "hi": 0.0002702138955467365,
+     "build_s": 0.0035108850000042935,
+     "sample_s": 0.05784171799999882,
+     "decode_s": 0.03250129399999935,
+     "scale": 1.0,
+     "seed": 20262217
+    },
+    "verdict": "no significant difference",
+    "p_value": 1.0
+   },
+   {
+    "basis": "X",
+    "candidate": {
+     "schedule": "Claude followup",
+     "basis": "X",
+     "ticks": 4,
+     "shots": 1000000,
+     "failures": 258,
+     "rate": 0.000258,
+     "lo": 0.00022838368436576336,
+     "hi": 0.00029145577751304454,
+     "build_s": 0.0031579500000020744,
+     "sample_s": 0.05945965000000086,
+     "decode_s": 0.032440071000003456,
+     "scale": 1.0,
+     "seed": 20262208
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 303,
+     "rate": 0.000303,
+     "lo": 0.000270753938287297,
+     "hi": 0.0003390851778615452,
+     "build_s": 0.003513714000000334,
+     "sample_s": 0.05619781300000426,
+     "decode_s": 0.03335869200000019,
+     "scale": 1.0,
+     "seed": 20262218
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.05741107539742192
+   }
+  ],
+  "2": [
+   {
+    "basis": "Z",
+    "candidate": {
+     "schedule": "Claude followup",
+     "basis": "Z",
+     "ticks": 4,
+     "shots": 1000000,
+     "failures": 806,
+     "rate": 0.000806,
+     "lo": 0.0007522634645820178,
+     "hi": 0.0008635717870740963,
+     "build_s": 0.003078915999999765,
+     "sample_s": 0.058828734000002214,
+     "decode_s": 0.04201353399999874,
+     "scale": 2.0,
+     "seed": 20263207
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 871,
+     "rate": 0.000871,
+     "lo": 0.0008150670534560098,
+     "hi": 0.0009307676988123759,
+     "build_s": 0.0034833839999990346,
+     "sample_s": 0.06935741099999859,
+     "decode_s": 0.04456904799999961,
+     "scale": 2.0,
+     "seed": 20263217
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.11230413187259775
+   },
+   {
+    "basis": "X",
+    "candidate": {
+     "schedule": "Claude followup",
+     "basis": "X",
+     "ticks": 4,
+     "shots": 1000000,
+     "failures": 994,
+     "rate": 0.000994,
+     "lo": 0.000934124716152345,
+     "hi": 0.0010577090911208014,
+     "build_s": 0.003134971000001485,
+     "sample_s": 0.05888148399999693,
+     "decode_s": 0.042363313999999264,
+     "scale": 2.0,
+     "seed": 20263208
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 1150,
+     "rate": 0.00115,
+     "lo": 0.001085461413007265,
+     "hi": 0.001218371195735333,
+     "build_s": 0.0033588690000030397,
+     "sample_s": 0.06859415600000318,
+     "decode_s": 0.044935428000002275,
+     "scale": 2.0,
+     "seed": 20263218
+    },
+    "verdict": "better",
+    "p_value": 0.0007492464184498433
+   }
+  ]
+ },
+ "overall": "The schedule is valid with 4 ticks. It is significantly better than AlphaSyndrome in 1 of 4 settings and worse in none."
+}

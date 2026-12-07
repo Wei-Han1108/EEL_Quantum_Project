@@ -1,0 +1,22 @@
+{
+ "name": "Negative control conflict",
+ "file": "ai_eval/candidates/negative_control_conflict.json",
+ "shots": 1000000,
+ "seed": 20261207,
+ "validity": {
+  "ticks": 4,
+  "gates": 24,
+  "coverage": true,
+  "no_conflicts": false,
+  "parity_readout": false,
+  "QND_checks": false,
+  "logical_preserved": false
+ },
+ "valid": false,
+ "meets_tick_limit": true,
+ "problems": [
+  "tick 1: qubit d5 is used more than once",
+  "tick 1: qubit a10 is used more than once"
+ ],
+ "overall": "The schedule is invalid."
+}

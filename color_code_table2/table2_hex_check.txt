@@ -1,0 +1,41 @@
+Hexagonal Color Code [[7,1,3]], 1000000 shots per circuit
+
+Repo noise model (ancilla qubits only)
+
+decoder    schedule      model                 ErrX        ErrZ     Overall Depth
+BP-OSD     AlphaSyndrome paper             4.64e-04    5.78e-04    1.04e-03    14
+BP-OSD     AlphaSyndrome Ancilla-only      5.15e-04    5.98e-04    1.11e-03    14
+BP-OSD     Low Depth     paper             5.30e-03    1.67e-02    2.20e-02     7
+BP-OSD     Low Depth     Ancilla-only      5.14e-03    1.68e-02    2.18e-02     7
+Unionfind  AlphaSyndrome paper             4.12e-04    4.56e-04    8.68e-04    11
+Unionfind  AlphaSyndrome Ancilla-only      3.98e-04    3.99e-04    7.97e-04    11
+Unionfind  Low Depth     paper             5.23e-03    1.67e-02    2.18e-02     7
+Unionfind  Low Depth     Ancilla-only      5.15e-03    1.68e-02    2.18e-02     7
+
+BP-OSD     model Ancilla-only: overall reduction 94.90%
+Unionfind  model Ancilla-only: overall reduction 96.35%
+
+Standard-noise: Data-qubit idle and 2-qubit CNOT noise
+
+decoder    schedule      model                 ErrX        ErrZ     Overall Depth
+BP-OSD     AlphaSyndrome Standard-noise    6.59e-02    6.62e-02    1.28e-01    14
+BP-OSD     Low Depth     Standard-noise    3.75e-02    3.75e-02    7.36e-02     7
+Unionfind  AlphaSyndrome Standard-noise    3.48e-02    3.74e-02    7.10e-02    11
+Unionfind  Low Depth     Standard-noise    1.93e-02    2.78e-02    4.66e-02     7
+
+BP-OSD     model Standard-noise: overall reduction -73.58%
+Unionfind  model Standard-noise: overall reduction -52.30%
+
+Noise targets, repo noise model (ancilla qubits only)
+
+data qubits 0..6, ancilla qubits 7..12
+noise targets (qubit: count): {7: 13, 8: 13, 9: 13, 10: 13, 11: 13, 12: 13}
+noise operations on data qubits:    0
+noise operations on ancilla qubits: 78
+
+Noise targets, standard noise (all qubits)
+
+data qubits 0..6, ancilla qubits 7..12
+noise targets (qubit: count): {0: 13, 1: 13, 2: 13, 3: 13, 4: 13, 5: 13, 6: 13, 7: 13, 8: 13, 9: 13, 10: 13, 11: 13, 12: 13}
+noise operations on data qubits:    91
+noise operations on ancilla qubits: 78

@@ -1,0 +1,192 @@
+{
+ "name": "ChatGPT demo-prep ASAP",
+ "file": "ai_eval/candidates/chatgpt_demo_prep_asap.json",
+ "shots": 1000000,
+ "seed": 20261207,
+ "validity": {
+  "ticks": 7,
+  "gates": 24,
+  "coverage": true,
+  "no_conflicts": true,
+  "parity_readout": true,
+  "QND_checks": true,
+  "logical_preserved": true
+ },
+ "valid": true,
+ "meets_tick_limit": true,
+ "problems": [],
+ "faults": {
+  "faults": 168,
+  "Z": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  },
+  "X": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  }
+ },
+ "reference_faults": {
+  "faults": 192,
+  "Z": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  },
+  "X": {
+   "failing_faults": 0,
+   "first_order_probability": 0,
+   "examples": []
+  }
+ },
+ "stim_cross_checks": 336,
+ "sampling": {
+  "1": [
+   {
+    "basis": "Z",
+    "candidate": {
+     "schedule": "ChatGPT demo-prep ASAP",
+     "basis": "Z",
+     "ticks": 7,
+     "shots": 1000000,
+     "failures": 223,
+     "rate": 0.000223,
+     "lo": 0.00019559177513157143,
+     "hi": 0.00025424795564832104,
+     "build_s": 0.0037136389999972153,
+     "sample_s": 0.0955960319999889,
+     "decode_s": 0.032281019999999216,
+     "scale": 1.0,
+     "seed": 20262207
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 238,
+     "rate": 0.000238,
+     "lo": 0.0002096257199898341,
+     "hi": 0.0002702138955467365,
+     "build_s": 0.0033286219999979494,
+     "sample_s": 0.0550502029999933,
+     "decode_s": 0.030090676999989796,
+     "scale": 1.0,
+     "seed": 20262217
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.484739422010605
+   },
+   {
+    "basis": "X",
+    "candidate": {
+     "schedule": "ChatGPT demo-prep ASAP",
+     "basis": "X",
+     "ticks": 7,
+     "shots": 1000000,
+     "failures": 398,
+     "rate": 0.000398,
+     "lo": 0.0003607788106704963,
+     "hi": 0.0004390595756039739,
+     "build_s": 0.00332100099998911,
+     "sample_s": 0.062183231999995314,
+     "decode_s": 0.03208971699999097,
+     "scale": 1.0,
+     "seed": 20262208
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 303,
+     "rate": 0.000303,
+     "lo": 0.000270753938287297,
+     "hi": 0.0003390851778615452,
+     "build_s": 0.0033769270000050255,
+     "sample_s": 0.05774663699999394,
+     "decode_s": 0.03390554000000634,
+     "scale": 1.0,
+     "seed": 20262218
+    },
+    "verdict": "worse",
+    "p_value": 0.0003322934504365756
+   }
+  ],
+  "2": [
+   {
+    "basis": "Z",
+    "candidate": {
+     "schedule": "ChatGPT demo-prep ASAP",
+     "basis": "Z",
+     "ticks": 7,
+     "shots": 1000000,
+     "failures": 908,
+     "rate": 0.000908,
+     "lo": 0.0008508533714117228,
+     "hi": 0.0009689810965898021,
+     "build_s": 0.003289960000003589,
+     "sample_s": 0.0680722630000048,
+     "decode_s": 0.046657065000005105,
+     "scale": 2.0,
+     "seed": 20263207
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "Z",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 871,
+     "rate": 0.000871,
+     "lo": 0.0008150670534560098,
+     "hi": 0.0009307676988123759,
+     "build_s": 0.0033842520000035847,
+     "sample_s": 0.08571757900000421,
+     "decode_s": 0.05367858600000375,
+     "scale": 2.0,
+     "seed": 20263217
+    },
+    "verdict": "no significant difference",
+    "p_value": 0.3801494490317072
+   },
+   {
+    "basis": "X",
+    "candidate": {
+     "schedule": "ChatGPT demo-prep ASAP",
+     "basis": "X",
+     "ticks": 7,
+     "shots": 1000000,
+     "failures": 1535,
+     "rate": 0.001535,
+     "lo": 0.0014601604647054235,
+     "hi": 0.0016136691861252455,
+     "build_s": 0.0032855249999954594,
+     "sample_s": 0.06717103999999097,
+     "decode_s": 0.04763636799999915,
+     "scale": 2.0,
+     "seed": 20263208
+    },
+    "reference": {
+     "schedule": "AlphaSyndrome",
+     "basis": "X",
+     "ticks": 8,
+     "shots": 1000000,
+     "failures": 1150,
+     "rate": 0.00115,
+     "lo": 0.001085461413007265,
+     "hi": 0.001218371195735333,
+     "build_s": 0.0035415950000015073,
+     "sample_s": 0.09753512100000705,
+     "decode_s": 0.046711779000006004,
+     "scale": 2.0,
+     "seed": 20263218
+    },
+    "verdict": "worse",
+    "p_value": 1.0457706838098183e-13
+   }
+  ]
+ },
+ "overall": "The schedule is valid with 7 ticks. It is significantly WORSE than AlphaSyndrome in 2 of 4 settings. Error-correction performance is not preserved."
+}
